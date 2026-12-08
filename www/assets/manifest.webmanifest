@@ -1,1 +1,28 @@
-
+{
+  "id": "./",
+  "name": "مغامرة الناموسة",
+  "short_name": "الناموسة",
+  "description": "مغامرة منصات وأكشن عربية بعشر مراحل وزعماء وتحكم باللمس.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#071426",
+  "theme_color": "#071426",
+  "icons": [
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
